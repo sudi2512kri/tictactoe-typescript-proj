@@ -1,0 +1,15 @@
+{
+  "compilerOptions": {
+    "strict": true,
+    "module": "esnext",
+    "jsx": "preserve",
+    "esModuleInterop": true,
+    "sourceMap": true,
+    "allowJs": true,
+    "lib": ["esnext", "dom"],
+    "target": "es2019",
+    "rootDir": "src",
+    "moduleResolution": "bundler"
+  },
+  "include": ["src/**/*"]
+}
